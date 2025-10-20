@@ -2,6 +2,8 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -11,6 +13,27 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.ACT_LOGIN">
+        <activity
+            android:name=".CrearClaveActivity"
+            android:exported="false" />
+        <activity
+            android:name=".recuperar"
+            android:exported="false" />
+        <activity
+            android:name=".ModificarEliminar"
+            android:exported="false" />
+        <activity
+            android:name=".Listado"
+            android:exported="false" />
+        <activity
+            android:name=".Registro"
+            android:exported="false" />
+        <activity
+            android:name=".CRUD_Usuarios"
+            android:exported="false" />
+        <activity
+            android:name=".MicroServicios"
+            android:exported="false" />
         <activity
             android:name=".Swalert"
             android:exported="false" />
